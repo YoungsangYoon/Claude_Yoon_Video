@@ -1,0 +1,17 @@
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Video files (share a link instead)
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.MP4
+*.MOV
+
+# Photo originals may contain location data
+*.heic
+*.HEIC
